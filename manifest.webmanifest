@@ -1,0 +1,17 @@
+{
+  "name": "Demon Sketchpad",
+  "short_name": "Sketchpad",
+  "description": "Mobile drawing, manga and 2D animation studio. Everything is drawn by hand and stored on your device.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#151618",
+  "theme_color": "#151618",
+  "categories": ["graphics", "productivity", "entertainment"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
